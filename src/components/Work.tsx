@@ -21,6 +21,9 @@ const projectImages = [
   "/images/project-7.jpg",
   "/images/project-8.jpg",
   "/images/project-9.jpg",
+  // 10 · ADAPTIVE, carte exportée de la maquette Figma (deux écrans sur
+  // panneau vert forêt).
+  "/images/project-adaptive.jpg",
 ];
 
 const typologies = ["All", "Research", "Objects", "Spatial", "Consulting"];
@@ -40,6 +43,7 @@ const projectTypologies = [
   "Objects",    // 7 Le Grand Dehors
   "Objects",    // 8 Maison Modèle
   "Spatial",    // 9 La Rue
+  "Consulting", // 10 ADAPTIVE (design de service)
 ];
 
 // Fiches projet existantes, par index. Les autres cartes restent
@@ -52,6 +56,7 @@ const projectLinks: Record<number, string> = {
   4: "/work/la-voie/films",
   5: "/work/marseille-2050",      // « Ici, ça chauffe » → la fiche Marseille 2050
   6: "/work/tabouret-vivant",    // Tabouret vivant → l'atelier de l'Epinay
+  10: "/work/adaptive",          // ADAPTIVE → la fiche du projet
 };
 
 export function Work() {
@@ -60,7 +65,11 @@ export function Work() {
 
   const filteredProjects = t.work.projects
     .map((project, i) => ({ ...project, imageUrl: projectImages[i], index: i, typology: projectTypologies[i] }))
-    .filter(p => activeFilter === "All" || p.typology === activeFilter);
+    .filter(p => activeFilter === "All" || p.typology === activeFilter)
+    // ADAPTIVE (index 10) passe en tête de la grille (demande de Justyna,
+    // 18 décembre 2026). On trie l'affichage plutôt que d'insérer le projet en
+    // position 0 : les tableaux ci-dessus restent alignés sur translations.ts.
+    .sort((a, b) => Number(b.index === 10) - Number(a.index === 10));
 
   return (
     <section id="work" className="px-6 md:px-12 py-32 md:py-40">
@@ -107,7 +116,7 @@ export function Work() {
 
         {/* Project grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 md:gap-x-12 gap-y-12 md:gap-y-20 lg:gap-y-32">
-          {filteredProjects.map((project) => (
+          {filteredProjects.map((project, position) => (
             <ProjectCard
               key={project.index}
               title={project.title}
@@ -115,7 +124,7 @@ export function Work() {
               year={project.year}
               description={project.description}
               imageUrl={project.imageUrl}
-              index={project.index}
+              index={position}
               href={projectLinks[project.index]}
             />
           ))}

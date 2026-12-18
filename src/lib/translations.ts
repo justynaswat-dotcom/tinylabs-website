@@ -89,6 +89,12 @@ export const translations = {
           category: "Spatial Systems",
           year: "2025",
           description: "A scale model of a street, used to discuss how public space is shared between its users."
+        },
+        {
+          title: "ADAPTIVE",
+          category: "Service Design",
+          year: "2026",
+          description: "Daily adaptive coaching for female endurance athletes in hormonal transition: research, service design, the app and the launch site, ahead of a first pilot this winter."
         }
       ]
     },
@@ -213,6 +219,12 @@ export const translations = {
           category: "Systèmes Spatiaux",
           year: "2025",
           description: "Une maquette de rue, pour discuter du partage de l'espace public entre ceux qui l'utilisent."
+        },
+        {
+          title: "ADAPTIVE",
+          category: "Design de service",
+          year: "2026",
+          description: "Un coaching qui s'adapte chaque jour pour les sportives d'endurance en transition hormonale : recherche, design de service, l'application et le site de lancement, avant un premier pilote cet hiver."
         }
       ]
     },
@@ -337,6 +349,12 @@ export const translations = {
           category: "Systemy Przestrzenne",
           year: "2025",
           description: "Makieta ulicy, do rozmowy o tym, jak dzielimy przestrzeń publiczną."
+        },
+        {
+          title: "ADAPTIVE",
+          category: "Projektowanie Usług",
+          year: "2026",
+          description: "Codzienny, dopasowany coaching dla zawodniczek wytrzymałościowych w okresie zmian hormonalnych: badania, projektowanie usług, aplikacja i strona startowa, przed pierwszym pilotażem tej zimy."
         }
       ]
     },

@@ -1205,3 +1205,59 @@ header.tl-header.tl-shrunk { padding-block: 1.1rem; }
 .lv-demarche-legende span { display: inline-block; width: 2rem; height: 3px; background: var(--color-foreground); }
 .lv-volet-livre .lv-demarche + .lv-cas { margin-top: 5rem; }
 .lv-volet-livre .lv-partage + .lv-extrait { margin-top: 5rem; }
+
+/* ── Fiche ADAPTIVE (préfixe ad-) ─────────────────────────────────────────
+   Le vert forêt est celui de la marque ADAPTIVE (#273B37) : il porte
+   l'ouverture et le chapitre 02, comme sur la maquette Figma. Le reste de la
+   fiche garde la palette du site. */
+/* Sans image d'ouverture, le titre doit lui-même dégager l'en-tête fixe. */
+.ad-top { margin-top: var(--header-h); }
+.ad-title {
+  font-size: clamp(2.25rem, 4.6vw, 4.5rem);
+  max-width: 24ch;
+}
+.ad-figure { margin: 0; }
+.ad-figure img { display: block; width: 100%; height: auto; }
+.ad-chapter-title {
+  font-family: var(--font-grotesk);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.ad-chapter-body {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  margin: 0;
+}
+.ad-statement {
+  font-family: var(--font-grotesk);
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 3.5rem 0 0;
+  max-width: 40ch;
+}
+.ad-dark {
+  background: #273B37;
+  color: #F5F2EB;
+}
+.ad-dark .label { color: #A3A793; }
+.ad-dark .pp-caption { color: #A3A793; }
+.ad-team {
+  border-top: 1px solid var(--color-foreground);
+  padding-top: 1.25rem;
+}
+.ad-team h4 {
+  font-family: var(--font-nav);
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0 0 0.75rem;
+}
+.ad-team p {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}

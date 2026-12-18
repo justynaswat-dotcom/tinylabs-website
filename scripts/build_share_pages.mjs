@@ -44,6 +44,13 @@ const PAGES = [
     image: `${RACINE}/images/share/tabouret.jpg`,
   },
   {
+    slug: 'work/adaptive',
+    titre: "ADAPTIVE, coaching adaptatif pour les sportives d'endurance | TINYLABS",
+    description:
+      "Design de service pour ADAPTIVE (Amsterdam) : recherche, application, site de lancement et pilote pour les sportives d'endurance en transition hormonale.",
+    image: `${RACINE}/images/share/adaptive.jpg`,
+  },
+  {
     slug: 'work/la-voie',
     titre: "La Voie, concevoir le mouvement pour un futur commun | TINYLABS",
     description:
