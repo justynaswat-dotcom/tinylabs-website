@@ -28,13 +28,12 @@ const reveal = {
   transition: { duration: 1, ease: [0.4, 0, 0.2, 1] as const },
 };
 
-type Chapter = { label: string; title: string; body: string; statement?: string };
+type Chapter = { title: string; body: string; statement?: string };
 
 function ChapterHead({ c }: { c: Chapter }) {
   return (
     <motion.div {...reveal} className="pp-two-col">
       <div>
-        <p className="label" style={{ marginBottom: "1.25rem" }}>{c.label}</p>
         <h2 className="ad-chapter-title">{c.title}</h2>
       </div>
       <p className="ad-chapter-body">{c.body}</p>
