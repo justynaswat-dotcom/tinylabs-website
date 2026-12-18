@@ -56,7 +56,7 @@ const en = {
     pilot: {
       title: "The pilot",
       body:
-        "This winter, a first cohort of athletes, selected with the university partners, trains with ADAPTIVE through a full training block. Together we test whether the daily call is trusted, followed and useful, and we shape the next version of the service with the people it is built for.",
+        "This winter, a first cohort of athletes, selected with the university partners, trains with ADAPTIVE through a full training block. Together we test whether the daily call is trusted, followed and useful, and we shape the next version of the service with the people it is built for. The pilot supports Garmin, Suunto and Coros watches.",
       statement: "Designed with athletes, not just for them.",
     },
   },
@@ -142,7 +142,7 @@ const fr: AdaptiveContent = {
     pilot: {
       title: "Le pilote",
       body:
-        "Cet hiver, une première cohorte de sportives, sélectionnées avec les partenaires universitaires, s'entraîne avec ADAPTIVE pendant un bloc d'entraînement complet. Ensemble, nous vérifions que la décision du jour inspire confiance, qu'elle est suivie et utile, et nous construisons la prochaine version du service avec les personnes à qui il est destiné.",
+        "Cet hiver, une première cohorte de sportives, sélectionnées avec les partenaires universitaires, s'entraîne avec ADAPTIVE pendant un bloc d'entraînement complet. Ensemble, nous vérifions que la décision du jour inspire confiance, qu'elle est suivie et utile, et nous construisons la prochaine version du service avec les personnes à qui il est destiné. Le pilote prend en charge les montres Garmin, Suunto et Coros.",
       statement: "Conçu avec les sportives, pas seulement pour elles.",
     },
   },
@@ -228,7 +228,7 @@ const pl: AdaptiveContent = {
     pilot: {
       title: "Pilotaż",
       body:
-        "Tej zimy pierwsza grupa zawodniczek, wybranych razem z partnerami uniwersyteckimi, trenuje z ADAPTIVE przez cały blok treningowy. Razem sprawdzamy, czy codzienna decyzja budzi zaufanie, czy jest stosowana i przydatna, i kształtujemy kolejną wersję usługi z osobami, dla których powstaje.",
+        "Tej zimy pierwsza grupa zawodniczek, wybranych razem z partnerami uniwersyteckimi, trenuje z ADAPTIVE przez cały blok treningowy. Razem sprawdzamy, czy codzienna decyzja budzi zaufanie, czy jest stosowana i przydatna, i kształtujemy kolejną wersję usługi z osobami, dla których powstaje. Pilotaż obsługuje zegarki Garmin, Suunto i Coros.",
       statement: "Projektowane z zawodniczkami, nie tylko dla nich.",
     },
   },
