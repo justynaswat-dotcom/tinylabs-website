@@ -1,0 +1,118 @@
+/* Aperçu (route /preview/accueil) : l'accueil avec la barre de la page studio
+   (TINYLABS au centre) et deux titres en EB Garamond capitales. Le reste garde
+   les polices d'origine. Ne touche pas l'accueil réel. */
+body.hp-body { background: #f7f5f2; }
+@media (min-width: 768px) { body.hp-body .tl-header { display: none !important; } }
+body.hp-body .ts-bar { background: rgba(247, 245, 242, 0.9); --ts-side: clamp(1.25rem, 5vw, 5rem); --ts-ink: #1d2127; }
+
+.hp { --hp-serif: "EB Garamond Variable", "EB Garamond", Garamond, Georgia, serif; --hp-col: 68rem; }
+
+/* ── 1 · Ouverture : un seul axe central ─────────────────────────────────── */
+.hp > section:first-of-type {
+  min-height: auto !important;
+  padding-top: clamp(9rem, 22vh, 13rem) !important;
+  padding-bottom: clamp(5rem, 12vh, 8rem) !important;
+}
+.hp > section:first-of-type > div:first-child { max-width: var(--hp-col) !important; justify-content: flex-start !important; }
+.hp > section:first-of-type h1 {
+  font-family: var(--hp-serif) !important;
+  font-weight: 400 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+  line-height: 1.1;
+  font-size: clamp(1.6rem, 3.4vw, 3.4rem) !important;
+  max-width: none !important;
+  margin: 0 auto;
+  text-align: center;
+  text-wrap: balance;
+}
+/* Mission / Approche : deux colonnes égales, alignées sur la largeur du titre */
+.hp > section:first-of-type .md\:max-w-\[75\%\] {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 5rem) !important;
+  max-width: 100% !important;
+  margin-top: clamp(4rem, 10vh, 6.5rem) !important;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(29, 33, 39, 0.14);
+}
+.hp > section:first-of-type .md\:max-w-\[75\%\] p:not(.label) {
+  font-size: 1rem !important;
+  line-height: 1.65 !important;
+}
+/* le petit trait « scroll » n'a plus de sens ici */
+.hp > section:first-of-type > div:last-child { display: none; }
+
+/* ── 2 · Travaux : titre centré, filtres dessous ─────────────────────────── */
+.hp #work { padding-top: clamp(3rem, 8vh, 5rem) !important; }
+.hp #work > div > div:first-child { margin-bottom: clamp(3rem, 7vh, 5rem) !important; }
+.hp #work > div > div:first-child > div:first-child {
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center;
+  gap: 2rem !important;
+}
+.hp #work h2 {
+  font-family: var(--hp-serif) !important;
+  font-weight: 400 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+  line-height: 1.12;
+  font-size: clamp(1.4rem, 2.4vw, 2.3rem) !important;
+  max-width: 30em !important;
+  margin: 0 auto;
+  text-wrap: balance;
+}
+.hp #work > div > div:first-child .flex-wrap { justify-content: center; }
+.hp #work > div > div:first-child .h-px { display: none; }
+
+/* cartes : sans la bande grise du décalage (l'image remplit le cadre) */
+.hp #work .aspect-\[4\/5\] > div { transform: none !important; }
+
+/* ── Mobile ──────────────────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .hp > section:first-of-type { padding-top: 7rem !important; padding-bottom: 4rem !important; }
+  .hp > section:first-of-type h1 { font-size: 1.6rem !important; line-height: 1.14; }
+  .hp > section:first-of-type .md\:max-w-\[75\%\] { grid-template-columns: 1fr; margin-top: 3rem !important; }
+}
+
+/* ── 3 · Philosophie (polices d'origine) : même axe centré, moins de vide ── */
+.hp #about { padding-top: clamp(5rem, 12vh, 8rem) !important; padding-bottom: clamp(4rem, 10vh, 6rem) !important; }
+.hp #about > div { max-width: var(--hp-col) !important; }
+.hp #about > div > div:first-child { margin-bottom: clamp(3rem, 7vh, 4.5rem) !important; text-align: center; }
+.hp #about > div > div:first-child .label { margin-bottom: 1.25rem !important; }
+.hp #about > div > div:first-child h2 { margin: 0 auto; max-width: 30ch !important; text-wrap: balance; }
+/* les quatre piliers : grille 2 × 2 serrée, filet au-dessus de chacun */
+.hp #about .md\:grid-cols-2 { column-gap: clamp(2rem, 5vw, 5rem) !important; row-gap: 2.75rem !important; margin-bottom: clamp(3.5rem, 8vh, 5rem) !important; }
+.hp #about .md\:grid-cols-2 > div { border-top: 1px solid rgba(29, 33, 39, 0.14); padding-top: 1.25rem; }
+.hp #about .md\:grid-cols-2 p.pl-6 { padding-left: 0 !important; line-height: 1.65; }
+.hp #about .md\:grid-cols-2 .mb-5 { margin-bottom: 0.75rem !important; }
+.hp #about .h-px { display: none; }
+/* le manifeste : centré, intitulé dessous */
+.hp #about blockquote { text-align: center; }
+.hp #about > div > div:last-child { max-width: 46rem !important; margin: 0 auto; }
+.hp #about blockquote .p-large { margin-bottom: 1rem !important; text-wrap: balance; }
+
+/* ── 4 · Contact : séparé de la philosophie, colonnes aérées ─────────────── */
+.hp #contact { padding-top: clamp(4rem, 10vh, 6rem) !important; padding-bottom: 3rem !important; }
+.hp #contact > div { max-width: var(--hp-col) !important; border-top: 1px solid rgba(29, 33, 39, 0.14); padding-top: clamp(3.5rem, 8vh, 5rem); }
+.hp #contact .md\:grid-cols-12 { margin-bottom: clamp(3.5rem, 8vh, 5rem) !important; }
+.hp #contact h2 { margin-bottom: 1rem !important; }
+.hp #contact .p-large { margin-bottom: 1rem !important; }
+.hp #contact .md\:col-start-10 > div { display: flex; flex-direction: column; gap: 1.6rem; }
+.hp #contact .md\:col-start-10 .label { margin-bottom: 0.4rem !important; }
+.hp #contact .md\:col-start-10 a, .hp #contact .md\:col-start-10 p:not(.label) { font-size: 1rem !important; line-height: 1.5; }
+@media (min-width: 768px) {
+  .hp #contact .md\:col-span-4 { grid-column: 9 / span 4 !important; }
+}
+
+/* Finitions : rangées de projets plus serrées, moins de vide avant le contact. */
+@media (min-width: 1024px) { .hp #work .grid { row-gap: 5rem !important; } }
+.hp #work { padding-bottom: clamp(5rem, 12vh, 7rem) !important; }
+.hp #about { padding-bottom: 0 !important; }
+.hp #contact { padding-top: clamp(3.5rem, 8vh, 5rem) !important; }
+.hp #contact h2 { text-wrap: balance; hyphens: none; }
+@media (min-width: 1024px) {
+  .hp #contact h2 { white-space: nowrap; font-size: clamp(1.7rem, 2.3vw, 2.25rem) !important; text-wrap: nowrap; }
+}
+.hp > section:first-of-type .label { margin-bottom: 0.75rem !important; }

@@ -7,6 +7,7 @@ import { About } from "./components/About";
 import { Footer } from "./components/Footer";
 import { ProjectPage } from "./components/ProjectPage";
 import { StoolStudioPage } from "./components/StoolStudioPage";
+import { HomePreview } from "./components/HomePreview";
 import { LaVoiePage } from "./components/LaVoiePage";
 import { AdaptivePage } from "./components/AdaptivePage";
 import { LaVoieVoletPage } from "./components/LaVoieVolets";
@@ -48,7 +49,7 @@ export default function App() {
           <ScrollProgress />
           <Header />
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<HomePreview />} />
             <Route path="/work/marseille-2050" element={<ProjectPage />} />
             <Route path="/work/tabouret-vivant" element={<StoolStudioPage />} />
             <Route path="/work/tabouret-vivant/studio" element={<StoolStudioPage />} />

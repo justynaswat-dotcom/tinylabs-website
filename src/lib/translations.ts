@@ -19,11 +19,11 @@ export const translations = {
       headline: "We need new ways to navigate uncertainty, to build connections, and to design futures that are both desirable and grounded in reality.",
       mission: {
         title: "Mission",
-        text: "TINYLABS is an exploratory design studio dedicated to helping organisations understand complexity and move into action with clarity. We work through systemic design, weaving together beauty, rigour, and ecological intelligence. Our ambition is simple: to make sustainability tangible, inspiring, and operational across objects, spaces, infrastructures, and collective narratives."
+        text: "We work with materials and technology, and look at the systems around them: social, ecological, cultural. Depending on the project, that leads to a material experiment, a product, an exhibition, a space or advice for an organisation."
       },
       approach: {
         title: "Approach",
-        text: "From a single object to a city-wide strategy, we make complexity visible and actionable, producing things that can be held, spaces that can be inhabited, and strategies that can be implemented."
+        text: "The answer to a complex situation can be a network of small, tangible interventions that spread across scales. La Voie started with light electric vehicles. It became a book and a series of films."
       }
     },
     work: {
@@ -149,11 +149,11 @@ export const translations = {
       headline: "Nous avons besoin de nouvelles façons de naviguer l'incertitude, de tisser des connexions, et de concevoir des futurs à la fois désirables et ancrés dans la réalité.",
       mission: {
         title: "Mission",
-        text: "TINYLABS est un studio de design exploratoire dédié à aider les organisations à comprendre la complexité et à passer à l'action avec clarté. Nous travaillons par le design systémique, en tissant ensemble beauté, rigueur et intelligence écologique. Notre ambition est simple : rendre la durabilité tangible, inspirante et opérationnelle à travers objets, espaces, infrastructures et récits collectifs."
+        text: "Nous travaillons avec les matériaux et la technologie, en regardant les systèmes qui les entourent\u00A0: social, écologique, culturel. Selon le projet, cela mène à une expérimentation matérielle, un produit, une exposition, un espace ou du conseil pour une organisation."
       },
       approach: {
         title: "Approche",
-        text: "D'un objet unique à une stratégie à l'échelle de la ville, nous rendons la complexité visible et actionnable, produisant des choses que l'on peut tenir, des espaces que l'on peut habiter, et des stratégies que l'on peut mettre en œuvre."
+        text: "La réponse à une situation complexe peut être un réseau de petites interventions tangibles qui se propagent à travers les échelles. La Voie est partie des véhicules électriques légers. Le projet est devenu un livre et une série de films."
       }
     },
     work: {
@@ -279,11 +279,11 @@ export const translations = {
       headline: "Potrzebujemy nowych sposobów nawigowania niepewnością, budowania połączeń i projektowania przyszłości, które są zarówno pożądane, jak i zakorzenione w rzeczywistości.",
       mission: {
         title: "Misja",
-        text: "TINYLABS to eksploratoryjne studio designu dedykowane pomaganiu organizacjom w rozumieniu złożoności i przechodzeniu do działania z jasnością. Pracujemy przez projektowanie systemowe, splatając razem piękno, rygor i ekologiczną inteligencję. Nasza ambicja jest prosta: uczynić zrównoważoność namacalną, inspirującą i operacyjną poprzez obiekty, przestrzenie, infrastruktury i zbiorowe narracje."
+        text: "Pracujemy z\u00A0materiałami i\u00A0technologią, przyglądając się systemom, które je otaczają: społecznym, ekologicznym, kulturowym. Zależnie od projektu prowadzi to do eksperymentu materiałowego, produktu, wystawy, przestrzeni albo doradztwa dla organizacji."
       },
       approach: {
         title: "Podejście",
-        text: "Od pojedynczego obiektu po strategię na skalę miasta, czynimy złożoność widoczną i możliwą do działania, tworząc rzeczy, które można trzymać, przestrzenie, które można zamieszkać, i strategie, które można wdrożyć."
+        text: "Odpowiedzią na złożoną sytuację może być sieć małych, namacalnych interwencji, które rozchodzą się w\u00A0różnych skalach. Projekt La Voie zaczął się od lekkich pojazdów elektrycznych. Skończył się książką i\u00A0serią filmów."
       }
     },
     work: {
