@@ -59,6 +59,9 @@ const projectLinks: Record<number, string> = {
   10: "/work/adaptive",          // ADAPTIVE → la fiche du projet
 };
 
+const FIRST = [6, 10];
+const rank = (i: number) => (FIRST.includes(i) ? FIRST.indexOf(i) - FIRST.length : 0);
+
 export function Work() {
   const { t } = useLanguage();
   const [activeFilter, setActiveFilter] = useState("All");
@@ -66,10 +69,11 @@ export function Work() {
   const filteredProjects = t.work.projects
     .map((project, i) => ({ ...project, imageUrl: projectImages[i], index: i, typology: projectTypologies[i] }))
     .filter(p => activeFilter === "All" || p.typology === activeFilter)
-    // ADAPTIVE (index 10) passe en tête de la grille (demande de Justyna,
-    // 18 décembre 2026). On trie l'affichage plutôt que d'insérer le projet en
+    // Ordre d'affichage : le Tabouret vivant (index 6) en tête (demande de
+    // Justyna, 20 décembre 2026), puis ADAPTIVE (index 10, 18 décembre), puis
+    // le reste dans l'ordre. On trie l'affichage plutôt que d'insérer en
     // position 0 : les tableaux ci-dessus restent alignés sur translations.ts.
-    .sort((a, b) => Number(b.index === 10) - Number(a.index === 10));
+    .sort((a, b) => rank(a.index) - rank(b.index));
 
   return (
     <section id="work" className="px-6 md:px-12 py-32 md:py-40">
