@@ -6,7 +6,7 @@ import { Work } from "./components/Work";
 import { About } from "./components/About";
 import { Footer } from "./components/Footer";
 import { ProjectPage } from "./components/ProjectPage";
-import { StoolPage } from "./components/StoolPage";
+import { StoolStudioPage } from "./components/StoolStudioPage";
 import { LaVoiePage } from "./components/LaVoiePage";
 import { AdaptivePage } from "./components/AdaptivePage";
 import { LaVoieVoletPage } from "./components/LaVoieVolets";
@@ -50,7 +50,8 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/work/marseille-2050" element={<ProjectPage />} />
-            <Route path="/work/tabouret-vivant" element={<StoolPage />} />
+            <Route path="/work/tabouret-vivant" element={<StoolStudioPage />} />
+            <Route path="/work/tabouret-vivant/studio" element={<StoolStudioPage />} />
             <Route path="/work/adaptive" element={<AdaptivePage />} />
             <Route path="/work/la-voie" element={<LaVoiePage />} />
             <Route path="/work/la-voie/:volet" element={<LaVoieVoletPage />} />

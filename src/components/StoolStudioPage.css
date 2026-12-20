@@ -1,0 +1,231 @@
+/* ───────────────────────────────────────────────────────────────────────────
+   TABOURET VIVANT · version « studio » (aperçu, route /work/tabouret-vivant/studio)
+
+   Une seule couleur de fond pour toute l'histoire (#A6B2C2, le gris-bleu des
+   fonds des études d'assemblage). Garamond en capitales pour le nom et les
+   lignes courtes, Inter pour les légendes. Rien d'autre : pas de filet, pas
+   de dégradé, pas d'ombre.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.ts {
+  --ts-bg: #a6b2c2;
+  --ts-ink: #1d2127;
+  --ts-soft: #3c434d;
+  --ts-serif: "EB Garamond Variable", "EB Garamond", Garamond, Georgia, serif;
+  --ts-sans: "Inter Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  --ts-gap: clamp(0.75rem, 1.4vw, 1.5rem);
+  --ts-side: clamp(1.25rem, 5vw, 5rem);
+  background: var(--ts-bg);
+  color: var(--ts-ink);
+  font-family: var(--ts-sans);
+  padding-bottom: 6rem;
+}
+
+/* La barre du site prend la couleur de l'histoire sur cette page. */
+body.ts-body { background: #a6b2c2; }
+body.ts-body .tl-header { background: rgba(166, 178, 194, 0.88) !important; }
+
+.ts img, .ts video { display: block; width: 100%; height: auto; }
+.ts figure { margin: 0; }
+
+/* ── Titres et lignes courtes ─────────────────────────────────────────── */
+.ts-serif {
+  font-family: var(--ts-serif);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
+  margin: 0;
+}
+.ts-name { font-size: clamp(2.6rem, 7.5vw, 7rem); letter-spacing: 0.04em; }
+.ts-line { font-size: clamp(1.35rem, 2.6vw, 2.25rem); max-width: 34ch; margin: 0 auto; }
+.ts-kicker {
+  font-family: var(--ts-serif);
+  font-size: 0.95rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+}
+.ts-place { font-size: 0.9375rem; color: var(--ts-soft); margin: 1.25rem 0 0; }
+.ts-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 2.5rem;
+  text-align: center;
+}
+.ts-cap {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ts-soft);
+  margin: 0.75rem 0 0;
+  max-width: 44ch;
+}
+.ts-body-text {
+  font-size: clamp(1rem, 1.2vw, 1.125rem);
+  line-height: 1.6;
+  max-width: 36rem;
+  margin: 1.75rem auto 0;
+  color: var(--ts-soft);
+}
+
+/* ── Mise en page ─────────────────────────────────────────────────────── */
+.ts-section { padding: clamp(5rem, 12vw, 11rem) var(--ts-side) 0; }
+.ts-center { text-align: center; }
+.ts .ts-wide { max-width: 88rem; margin-left: auto; margin-right: auto; }
+.ts .ts-mid { max-width: 56rem; margin-left: auto; margin-right: auto; }
+.ts .ts-narrow { max-width: 34rem; margin-left: auto; margin-right: auto; }
+.ts .ts-step { margin-top: clamp(4rem, 9vw, 8rem); }
+.ts .ts-step-s { margin-top: clamp(2.5rem, 5vw, 4.5rem); }
+
+.ts-row { display: grid; gap: var(--ts-gap); align-items: start; }
+.ts-row-3 { grid-template-columns: repeat(3, 1fr); }
+.ts-row-6 { grid-template-columns: repeat(6, 1fr); }
+/* Paire 3:2 + 4:5 à même hauteur : largeurs proportionnelles aux ratios. */
+.ts-pair-wide-tall { grid-template-columns: 1.5fr 0.8fr; }
+.ts .ts-pair-even { grid-template-columns: 1fr 1fr; max-width: 64rem; margin-left: auto; margin-right: auto; }
+
+/* ── Ouverture : bande de film, trois colonnes 9:16 ──────────────────── */
+.ts-open { padding: calc(var(--header-h, 5.8rem) + 1.25rem) var(--ts-side) 0; }
+.ts-strip {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  gap: var(--ts-gap);
+}
+.ts .ts-strip > * {
+  /* the whole strip fits the first screen: header + top padding + a little air below */
+  height: min(calc(100svh - 8.5rem), 62rem); /* strip starts ~7rem down; keep ~1.5rem of air below */
+  aspect-ratio: 9 / 16;
+  width: auto;
+  object-fit: cover;
+}
+.ts-strip video { background: #8e99a8; }
+.ts-title { text-align: center; padding-top: clamp(3.5rem, 7vw, 6rem); }
+
+/* ── L'objet seul ────────────────────────────────────────────────────── */
+.ts-object { max-width: 30rem; margin: 0 auto; }
+.ts-object-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 1.25rem;
+  gap: 1rem;
+}
+.ts-object-name { font-size: clamp(1.25rem, 1.8vw, 1.6rem); white-space: nowrap; }
+.ts-link {
+  color: var(--ts-ink);
+  font-size: 0.8125rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.15rem;
+}
+.ts-link:hover { color: var(--ts-soft); }
+
+/* ── Crédits ─────────────────────────────────────────────────────────── */
+.ts-credits {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 0.9rem 2rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+.ts-credits dt { font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ts-soft); padding-top: 0.2rem; }
+.ts-credits dd { margin: 0; }
+.ts-credits a { color: inherit; }
+.ts-back { display: inline-block; margin-top: 4rem; color: var(--ts-ink); font-size: 0.8125rem; }
+
+/* ── Mobile ──────────────────────────────────────────────────────────── */
+@media (max-width: 47.99rem) {
+  .ts-strip { grid-template-columns: 1fr; }
+  .ts .ts-strip > * { height: auto; width: 100%; }
+  .ts-strip .ts-strip-side { display: none; }
+  .ts-row-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .ts-row-6 { grid-template-columns: repeat(3, 1fr); }
+  .ts .ts-pair-wide-tall, .ts .ts-pair-even { grid-template-columns: 1fr; row-gap: 2.5rem; }
+  .ts-credits { grid-template-columns: 1fr; gap: 0.25rem; }
+  .ts-credits dd { margin-bottom: 1rem; }
+}
+
+/* Wordmark trial on this page only: "TINYLABS × Studio Hors Échelle" */
+body.ts-body .tl-header .tl-wordmark .tl-wordmark-tiret { font-size: 0; }
+body.ts-body .tl-header .tl-wordmark .tl-wordmark-tiret::after {
+  content: "×";
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+/* Wordmark spacing: equal gaps around ×, no trailing letter-space after TINYLABS */
+body.ts-body .tl-header .tl-wordmark { gap: 0.4em; }
+body.ts-body .tl-header .tl-wordmark .tl-wordmark-tiret::after { font-size: 1.1rem; opacity: 0.72; }
+
+/* ── Barre de la page : menu coupé en deux, TINYLABS au centre ──────────── */
+.ts-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 60;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  padding: 1.6rem var(--ts-side);
+  background: rgba(166, 178, 194, 0.88);
+  backdrop-filter: blur(6px);
+  font-family: var(--font-nav, "DM Sans Variable", "DM Sans", sans-serif);
+  font-size: 1rem;
+}
+.ts-bar a, .ts-bar button { color: var(--ts-ink); text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+.ts-bar a:hover, .ts-bar button:hover { opacity: 0.55; }
+.ts-bar-side { display: flex; align-items: center; gap: 2.25rem; }
+.ts-bar-right { justify-content: flex-end; }
+.ts-bar-logo { font-size: 1.375rem; letter-spacing: 0.02em; }
+.ts-bar-langs { display: flex; gap: 0.9rem; padding-left: 2.25rem; border-left: 1px solid rgba(29,33,39,0.35); font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.12em; }
+.ts-bar-langs button { opacity: 0.5; }
+.ts-bar-langs button.is-on { opacity: 1; }
+@media (min-width: 768px) { body.ts-body .tl-header { display: none !important; } }
+@media (max-width: 767px) { .ts-bar { display: none; } }
+
+/* ── Variante « Formafantasma » (/work/tabouret-vivant/studio-ff) ─────────
+   Fond clair neutre, texte noir sans empattement, aligné à gauche en
+   colonne d'essai, petits intitulés à gauche, légendes numérotées. */
+.ts--ff { --ts-bg: #f2f1ee; --ts-ink: #111; --ts-soft: #555; counter-reset: fig; }
+body.ts-ff-body { background: #f2f1ee; }
+body.ts-ff-body .ts-bar { background: rgba(242, 241, 238, 0.92); }
+.ts--ff .ts-serif {
+  font-family: var(--ts-sans);
+  text-transform: none;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+.ts--ff .ts-name { font-size: clamp(2.2rem, 5vw, 4.5rem); letter-spacing: -0.02em; }
+.ts--ff .ts-title { text-align: left; max-width: 88rem; margin: 0 auto; }
+.ts--ff .ts-line { font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.3; max-width: 30ch; margin: 0; }
+.ts--ff .ts-center { text-align: left; max-width: 88rem; margin-left: auto; margin-right: auto; }
+.ts--ff .ts-body-text { margin-left: 0; max-width: 40rem; color: var(--ts-ink); }
+.ts--ff .ts-label { letter-spacing: 0.04em; text-transform: none; font-size: 0.8125rem; color: var(--ts-soft); max-width: 88rem; margin-left: auto; margin-right: auto; }
+.ts--ff .ts-essay { display: grid; grid-template-columns: 1fr 3fr; gap: 2rem; max-width: 88rem; margin: 0 auto; }
+.ts--ff .ts-essay .ts-label { margin: 0.3rem 0 0; }
+.ts--ff .ts-essay .ts-body-text:first-child { margin-top: 0; }
+.ts--ff figure { counter-increment: fig; }
+.ts--ff figcaption.ts-cap::before { content: counter(fig) ". "; }
+.ts--ff .ts-link { color: var(--ts-ink); }
+@media (max-width: 767px) { .ts--ff .ts-essay { grid-template-columns: 1fr; gap: 0.75rem; } }
+.ts--ff .ts-essay .ts-label { max-width: none; margin: 0.3rem 0 0; }
+.ts--ff .ts-section.ts-center { max-width: none; }
+.ts--ff .ts-title { max-width: none; padding-left: 0; }
+
+/* Lignes courtes : sur une seule ligne quand elles tiennent, sinon coupe équilibrée */
+.ts .ts-line { max-width: 52ch; text-wrap: balance; }
+.ts .ts-body-text, .ts .ts-cap { text-wrap: pretty; }
+
+/* Resserrage vertical (20/12) : sections, étapes et paragraphes plus proches */
+.ts .ts-section { padding-top: clamp(3.5rem, 7vw, 6.5rem); }
+.ts .ts-step { margin-top: clamp(3rem, 6vw, 5rem); }
+.ts .ts-step-s { margin-top: clamp(1.75rem, 3.5vw, 3rem); }
+.ts .ts-body-text { margin-top: 1.1rem; }
+.ts .ts-kicker { margin-bottom: 0.6rem; }
+.ts .ts-line + .ts-body-text { margin-top: 1.25rem; }
+/* Photos qui suivent directement un texte : pas de double espace */
+.ts .ts-section-follow { padding-top: clamp(2rem, 4vw, 3.5rem); }
+/* Rangée des nœuds choisie dans Figma : 16:9 · 2:3 · 16:9, même hauteur */
+.ts .ts-row-joints { grid-template-columns: 1.778fr 0.667fr 1.778fr; }
+@media (max-width: 767px) { .ts .ts-row-joints { grid-template-columns: 1fr; } }
