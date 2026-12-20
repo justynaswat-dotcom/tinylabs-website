@@ -67,10 +67,10 @@ export const translations = {
           description: "A travelling exhibition for the City of Marseille on how the city will change with the climate by 2050. Fibois Île-de-France award, shown at Paris Design Week."
         },
         {
-          title: "Alpine bioregional materials: mycelium",
+          title: "Tabouret vivant",
           category: "Material Research",
           year: "2026–2028",
-          description: "A residency at l’atelier de l’Epinay: prototypes of conceptual furniture made from mycelium grown on local wood. Relational Tectonics research, with Adrien Rigobello."
+          description: "A playful exploration of what a piece of furniture could be. Mycelium and raw wool grown in a mould dug in the meadow, on legs of felled birch. L’Atelier de l’Épinay, with Adrien Rigobello."
         },
         {
           title: "Le Grand Dehors, seascape",
@@ -197,10 +197,10 @@ export const translations = {
           description: "Une exposition itinérante pour la Ville de Marseille sur la façon dont la ville va changer avec le climat d'ici 2050. Prix Fibois Île-de-France, présentée à la Paris Design Week."
         },
         {
-          title: "Matériaux biorégionaux alpins : mycélium",
+          title: "Tabouret vivant",
           category: "Recherche Matérielle",
           year: "2026–2028",
-          description: "Une résidence à l'atelier de l'Epinay : des prototypes de mobilier conceptuel en mycélium cultivé sur du bois local. Recherche Relational Tectonics, avec Adrien Rigobello."
+          description: "Une exploration ludique de ce que pourrait être un meuble. Du mycélium et de la laine brute moulés dans un trou creusé dans le pré, sur des pieds de bouleau abattu. L’Atelier de l’Épinay, avec Adrien\u00A0Rigobello."
         },
         {
           title: "Le Grand Dehors, paysage marin",
@@ -327,10 +327,10 @@ export const translations = {
           description: "Wystawa objazdowa dla miasta Marsylia o tym, jak miasto zmieni się wraz z klimatem do 2050 roku. Nagroda Fibois Île-de-France, pokazana na Paris Design Week."
         },
         {
-          title: "Alpejskie materiały bioregionalne: grzybnia",
+          title: "Tabouret vivant",
           category: "Badania Materiałowe",
           year: "2026–2028",
-          description: "Rezydencja w l’atelier de l’Epinay: prototypy koncepcyjnych mebli z grzybni wyhodowanej na lokalnym drewnie. Badania Relational Tectonics, z Adrienem Rigobello."
+          description: "Swobodne poszukiwanie tego, czym mógłby być mebel. Grzybnia i\u00A0surowa wełna uformowane w\u00A0dole wykopanym na łące, na nogach ze ściętej brzozy. L’Atelier de l’Épinay, z\u00A0Adrienem Rigobello."
         },
         {
           title: "Wielki Świat, pejzaż morski",

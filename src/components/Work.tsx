@@ -59,7 +59,7 @@ const projectLinks: Record<number, string> = {
   10: "/work/adaptive",          // ADAPTIVE → la fiche du projet
 };
 
-const FIRST = [6, 10];
+const FIRST = [6, 10, 5];
 const rank = (i: number) => (FIRST.includes(i) ? FIRST.indexOf(i) - FIRST.length : 0);
 
 export function Work() {
@@ -69,7 +69,8 @@ export function Work() {
   const filteredProjects = t.work.projects
     .map((project, i) => ({ ...project, imageUrl: projectImages[i], index: i, typology: projectTypologies[i] }))
     .filter(p => activeFilter === "All" || p.typology === activeFilter)
-    // Ordre d'affichage : le Tabouret vivant (index 6) en tête (demande de
+    // Ordre d’affichage : Tabouret vivant (6), ADAPTIVE (10), « Ici, ça chauffe » (5)
+    // en première ligne (demande de Justyna, 20 décembre 2026). Avant : le Tabouret vivant (index 6) en tête (demande de
     // Justyna, 20 décembre 2026), puis ADAPTIVE (index 10, 18 décembre), puis
     // le reste dans l'ordre. On trie l'affichage plutôt que d'insérer en
     // position 0 : les tableaux ci-dessus restent alignés sur translations.ts.
