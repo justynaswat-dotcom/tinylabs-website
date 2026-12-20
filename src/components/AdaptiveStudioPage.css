@@ -1,0 +1,46 @@
+/* ADAPTIVE · fiche « studio ». Même système que le Tabouret vivant (classes .ts),
+   couleurs de la marque ADAPTIVE : fond Mist #DDE1D6, encre Forest #273B37. */
+.ts.ts--adaptive { --ts-bg: #dde1d6; --ts-ink: #1f2f2b; --ts-soft: #4a605b; }
+body.ta-body { background: #dde1d6; }
+body.ta-body .ts-bar { background: rgba(221, 225, 214, 0.9); --ts-ink: #1f2f2b; }
+@media (min-width: 768px) { body.ta-body .tl-header { display: none !important; } }
+body.ta-body .tl-header { background: rgba(221, 225, 214, 0.9) !important; }
+
+.ts--adaptive .ta-open { padding: calc(var(--header-h, 5.8rem) + 3rem) var(--ts-side) 0; text-align: center; }
+.ts--adaptive .ta-open .ts-name { font-size: clamp(2.6rem, 7vw, 6.5rem); }
+.ts--adaptive .ta-img { display: block; width: 100%; height: auto; }
+.ts--adaptive .ta-quote {
+  font-family: var(--ts-serif); font-style: italic; font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+  line-height: 1.35; max-width: 36ch; margin: 0 auto; text-wrap: balance;
+}
+.ts--adaptive .ta-quote-by { margin-top: 1rem; font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ts-soft); }
+.ts--adaptive .ts-body-text { max-width: 40rem; margin-left: auto; margin-right: auto; }
+.ts--adaptive blockquote { margin-left: 0; margin-right: 0; }
+.ts--adaptive .ta-open { padding-top: calc(var(--header-h, 5.8rem) + 1.5rem); }
+.ts--adaptive .ta-hero-img { padding: clamp(2rem, 4vw, 3.5rem) var(--ts-side) 0; }
+.ts--adaptive .ta-open .ts-place { white-space: pre-line; line-height: 1.7; }
+/* L'offre, en fin de page */
+.ts--adaptive .ta-offer { max-width: 56rem; margin: 0 auto; }
+.ts--adaptive .ta-offer ol { list-style: none; margin: clamp(2rem, 4vw, 3rem) 0 0; padding: 0; }
+.ts--adaptive .ta-offer li {
+  display: grid; grid-template-columns: 2.5rem 11rem 1fr; gap: 1rem; align-items: baseline;
+  padding: 1.1rem 0; border-top: 1px solid rgba(31, 47, 43, 0.18);
+}
+.ts--adaptive .ta-offer li:last-child { border-bottom: 1px solid rgba(31, 47, 43, 0.18); }
+.ts--adaptive .ta-n { font-family: var(--ts-serif); font-size: 1.1rem; color: var(--ts-soft); }
+.ts--adaptive .ta-t { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
+.ts--adaptive .ta-d { font-size: 1rem; line-height: 1.6; }
+@media (max-width: 640px) { .ts--adaptive .ta-offer li { grid-template-columns: 2rem 1fr; } .ts--adaptive .ta-d { grid-column: 2; } }
+/* Optimisation mobile */
+@media (max-width: 640px) {
+  .ts--adaptive .ta-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 calc(var(--ts-side) * -1); padding: 0 var(--ts-side); }
+  .ts--adaptive .ta-scroll::-webkit-scrollbar { display: none; }
+  .ts--adaptive .ta-scroll img { width: 900px; max-width: none; }
+  .ts--adaptive .ta-offer li { row-gap: 0.35rem; padding: 0.9rem 0; }
+}
+/* Titre : Inter, capitales espacées (choix du 20/12) */
+.ts--adaptive .ta-open .ts-name {
+  font-family: "Inter", system-ui, sans-serif; font-weight: 500;
+  font-size: clamp(1.6rem, 2.6vw, 2.4rem); letter-spacing: 0.32em;
+  margin-right: -0.32em; /* recentre malgré l'espacement final */
+}

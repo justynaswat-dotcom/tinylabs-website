@@ -10,6 +10,7 @@ import { StoolStudioPage } from "./components/StoolStudioPage";
 import { HomePreview } from "./components/HomePreview";
 import { LaVoiePage } from "./components/LaVoiePage";
 import { AdaptivePage } from "./components/AdaptivePage";
+import { AdaptiveStudioPage } from "./components/AdaptiveStudioPage";
 import { LaVoieVoletPage } from "./components/LaVoieVolets";
 import { ScrollProgress } from "./components/ScrollProgress";
 import { LanguageProvider } from "./lib/LanguageContext";
@@ -53,7 +54,7 @@ export default function App() {
             <Route path="/work/marseille-2050" element={<ProjectPage />} />
             <Route path="/work/tabouret-vivant" element={<StoolStudioPage />} />
             <Route path="/work/tabouret-vivant/studio" element={<StoolStudioPage />} />
-            <Route path="/work/adaptive" element={<AdaptivePage />} />
+            <Route path="/work/adaptive" element={<AdaptiveStudioPage />} />
             <Route path="/work/la-voie" element={<LaVoiePage />} />
             <Route path="/work/la-voie/:volet" element={<LaVoieVoletPage />} />
           </Routes>
